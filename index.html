@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Casa Mia — Pizzeria artisanale authentique. Pizzas napolitaines cuites au four à bois, ingrédients frais sélectionnés avec soin.">
+  <meta property="og:title" content="Casa Mia — Pizzeria Artisanale">
+  <meta property="og:description" content="Pizzas artisanales cuites au four à bois, dans la tradition napolitaine.">
+  <title>Casa Mia — Pizzeria Artisanale</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Bande tricolore italienne -->
+  <div class="tricolor-bar" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="#hero" class="nav__logo">Casa Mia</a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">Notre Histoire</a></li>
+        <li><a href="#menu">La Carte</a></li>
+        <li><a href="#experience">Notre Savoir-faire</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav__burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Pizzeria Artisanale · Depuis 1987</p>
+      <h1 class="hero__title">Casa<br><em>Mia</em></h1>
+      <p class="hero__subtitle">Des pizzas préparées avec passion, dans le respect<br>de la tradition napolitaine.</p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--primary">Voir la carte</a>
+        <a href="#contact" class="btn btn--ghost">Nous trouver</a>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator" aria-hidden="true">
+      <span>Découvrir</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__text reveal">
+          <span class="section-eyebrow">Notre Histoire</span>
+          <h2 class="section-title">Une passion transmise<br>de génération en génération</h2>
+          <p>Fondée en 1987 par la famille Rossi, Casa Mia est née d'un amour profond pour la cuisine napolitaine et de la volonté de partager cette passion avec notre ville.</p>
+          <p>Chaque pizza est préparée à la main, avec une pâte levée 48 heures et des ingrédients soigneusement sélectionnés — tomates San Marzano, farine type 00, mozzarella di bufala — pour vous offrir une expérience authentique.</p>
+          <div class="about__values">
+            <div class="about__value">
+              <strong>+35</strong>
+              <span>Années d'expérience</span>
+            </div>
+            <div class="about__value">
+              <strong>100%</strong>
+              <span>Ingrédients frais</span>
+            </div>
+            <div class="about__value">
+              <strong>48h</strong>
+              <span>De fermentation</span>
+            </div>
+          </div>
+        </div>
+        <div class="about__visual reveal">
+          <div class="about__decor" aria-hidden="true">
+            <div class="about__circle about__circle--1"></div>
+            <div class="about__circle about__circle--2"></div>
+            <div class="about__card">
+              <div class="about__pizza-icon">🍕</div>
+              <p>"La pizza est l'âme de Naples"</p>
+              <cite>— Carlo Rossi, fondateur</cite>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow section-eyebrow--light">La Carte</span>
+        <h2 class="section-title section-title--light">Nos Incontournables</h2>
+        <p class="section-desc section-desc--light">Les pizzas préférées de nos clients, cuites au four à bois à 450°C.</p>
+      </div>
+
+      <div class="pizzas-grid pizzas-grid--bestsellers">
+
+        <!-- Labels de colonne -->
+        <div class="pizza-col-label reveal">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          Best-sellers
+        </div>
+        <div class="pizza-col-label pizza-col-label--gold reveal">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          Signatures
+        </div>
+        <div class="pizza-col-label pizza-col-label--veg reveal">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 22 C2 22 4 12 12 8 C12 8 14 16 10 20"/><path d="M12 8 C12 8 20 6 22 2 C22 2 14 6 12 8Z"/></svg>
+          Végétariennes
+        </div>
+
+        <!-- Colonne 1 : Best-sellers -->
+        <article class="pizza-card pizza-card--featured reveal">
+          <div class="pizza-card__header">
+            <h3 class="pizza-card__name">Margherita</h3>
+            <span class="pizza-card__price">9,50 €</span>
+          </div>
+          <p class="pizza-card__desc">Sauce tomate San Marzano, Mozzarella fior di latte, Pecorino rapé, Huile d'olive D.O.P, Basilic</p>
+          <div class="pizza-card__tags">
+            <span class="tag tag--classic">Classique</span>
+          </div>
+        </article>
+
+        <!-- Colonne 2 : Signatures -->
+        <article class="pizza-card pizza-card--featured reveal">
+          <div class="pizza-card__header">
+            <h3 class="pizza-card__name">Tartufo</h3>
+            <span class="pizza-card__price">21,00 €</span>
+          </div>
+          <p class="pizza-card__desc">Base crème de ricotta aromatisée à la truffe blanche d'été, Mozzarella fior di latte, Lamelles de truffes (selon arrivage de saison), Copeaux de parmegiano reggiano, Champignons émincés, Roquette, Burrata, Noisettes torréfiées, Huile d'olive à la truffe</p>
+          <div class="pizza-card__tags">
+            <span class="tag tag--premium">Signature</span>
+          </div>
+        </article>
+
+        <!-- Colonne 3 : Végétariennes -->
+        <article class="pizza-card pizza-card--featured reveal">
+          <div class="pizza-card__header">
+            <h3 class="pizza-card__name">Melanzana</h3>
+            <span class="pizza-card__price">14,00 €</span>
+          </div>
+          <p class="pizza-card__desc">Sauce tomate San Marzano, Mozzarella fior di latte, Aubergines, Parmesan Reggiano, Huile d'olive D.O.P</p>
+          <div class="pizza-card__tags">
+            <span class="tag tag--veg">Végétarienne</span>
+          </div>
+        </article>
+
+        <!-- Best-seller 2 -->
+        <article class="pizza-card pizza-card--featured reveal">
+          <div class="pizza-card__header">
+            <h3 class="pizza-card__name">Calabria</h3>
+            <span class="pizza-card__price">11,50 €</span>
+          </div>
+          <p class="pizza-card__desc">Sauce tomate picante San Marzano, Mozzarella fior di latte, Saucission italien piquant, Olives noires, Basilic</p>
+          <div class="pizza-card__tags">
+            <span class="tag tag--spicy">Épicée</span>
+          </div>
+        </article>
+
+        <!-- Signature 2 -->
+        <article class="pizza-card pizza-card--featured reveal">
+          <div class="pizza-card__header">
+            <h3 class="pizza-card__name">Salmone</h3>
+            <span class="pizza-card__price">16,50 €</span>
+          </div>
+          <p class="pizza-card__desc">Crème de ricotta, Mozzarella fior di latte, Saumon, Courgettes grillées, Citron, Huile d'olive D.O.P</p>
+          <div class="pizza-card__tags">
+            <span class="tag tag--fish">Poisson</span>
+          </div>
+        </article>
+
+        <!-- Végétarienne 2 -->
+        <article class="pizza-card pizza-card--featured reveal">
+          <div class="pizza-card__header">
+            <h3 class="pizza-card__name">Quattro Formaggi</h3>
+            <span class="pizza-card__price">12,50 €</span>
+          </div>
+          <p class="pizza-card__desc">Crème de ricotta, Mozzarella fior di latte, Gorgonzola, Copeaux de parmesan, Fromage italien Taleggio au lait cru de vache, Olives noires</p>
+          <div class="pizza-card__tags">
+            <span class="tag tag--veg">Végétarienne</span>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="menu__cta reveal">
+        <p>Et bien d'autres — entrées, desserts et boissons dans notre carte complète</p>
+        <a href="menu.pdf" target="_blank" class="btn btn--primary btn--large" download>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Voir la carte complète (PDF)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Pourquoi nous choisir</span>
+        <h2 class="section-title">L'expérience Casa Mia</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature reveal">
+          <div class="feature__icon" aria-hidden="true">🔥</div>
+          <h3>Four à bois traditionnel</h3>
+          <p>Nos pizzas sont cuites à 450°C dans un four à bois napolitain. Une cuisson parfaite en 90 secondes pour une pâte croustillante et fondante à la fois.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feature__icon" aria-hidden="true">🌿</div>
+          <h3>Ingrédients d'exception</h3>
+          <p>Nous sélectionnons chaque jour les meilleurs produits frais, complétés par des spécialités importées directement d'Italie : tomates San Marzano, farine type 00, mozzarella di bufala.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feature__icon" aria-hidden="true">🤌</div>
+          <h3>Pâte fermentée 48h</h3>
+          <p>Notre pâte est préparée à la main chaque matin et fermentée 48 heures. Résultat : une légèreté et une digestibilité incomparables, à la napolitaine.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feature__icon" aria-hidden="true">❤️</div>
+          <h3>Ambiance familiale</h3>
+          <p>Chez Casa Mia, vous êtes de la famille. Notre salle chaleureuse accueille jusqu'à 60 convives dans un cadre intimiste et convivial.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__info reveal">
+          <span class="section-eyebrow section-eyebrow--light">Nous trouver</span>
+          <h2 class="section-title section-title--light">Venez nous rendre visite</h2>
+          <div class="contact__details">
+
+            <div class="contact__item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <div>
+                <strong>Adresse</strong>
+                <p>3 bis Rue de la Varenne, 71380 Saint-Marcel</p>
+              </div>
+            </div>
+
+            <div class="contact__item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.76a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16c.026.307.026.615 0 .92z"/>
+              </svg>
+              <div>
+                <strong>Téléphone</strong>
+                <p><a href="tel:+33626075853">06 26 07 58 53</a></p>
+              </div>
+            </div>
+
+            <div class="contact__item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+              <div>
+                <strong>Horaires</strong>
+                <div class="hours">
+                  <div class="closed"><span>Lundi - Mardi</span><span>Fermé</span></div>
+                  <div><span>Mercredi – Jeudi</span><span>18h–21h30</span></div>
+                  <div><span>Vendredi – Samedi - Dimanche</span><span>18h–22h</span></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="contact__map reveal">
+          <div class="map-placeholder">
+            <div class="map-grid" aria-hidden="true"></div>
+            <div class="map-marker">
+              <div class="map-marker__pin">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="var(--rosso)" aria-hidden="true">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                </svg>
+              </div>
+              <div class="map-marker__label">
+                <strong>Casa Mia</strong>
+                <span>3 bis Rue de la Varenne, 71380 Saint-Marcel</span>
+              </div>
+            </div>
+            <a href="https://www.google.com/maps/search/3+bis+Rue+de+la+Varenne+71380+Saint-Marcel" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Ouvrir dans Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div>
+          <p class="footer__logo">Casa Mia</p>
+          <p class="footer__tagline">Pizzeria Artisanale · Depuis 1987</p>
+        </div>
+        <nav class="footer__nav" aria-label="Liens rapides">
+          <a href="#about">Notre Histoire</a>
+          <a href="#menu">La Carte</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer__flag" aria-label="Drapeau italien">
+          <span style="background:#009246"></span>
+          <span style="background:#f0f0f0"></span>
+          <span style="background:#ce2b37"></span>
+        </div>
+      </div>
+      <p class="footer__copy">© 2026 Casa Mia. Tous droits réservés. · 3 bis Rue de la Varenne, 71380 Saint-Marcel</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
